@@ -15,7 +15,7 @@ The Waveshare ESP32-S3-Nano is a compact ESP32-S3 development board featuring:
 
 ## Usage
 
-To use this board definition in your PlatformIO project, copy the `waveshare_esp32s3_nano.json` file to your project's `/boards/` directory and reference it in your `platformio.ini`:
+To use this board definition in your PlatformIO project, copy the [`waveshare_esp32s3_nano.json`](https://github.com/AureliusBinus/Green.Guardian/blob/main/boards/waveshare_esp32s3_nano.json) file to your project's `/boards/` directory and reference it in your `platformio.ini`:
 
 ```ini
 [env:waveshare_esp32s3_nano]
@@ -26,7 +26,7 @@ framework = arduino
 
 ## Global Installation
 
-If you want to make this board definition permanently available across all PlatformIO projects, copy the `waveshare_esp32s3_nano.json` file to:
+If you want to make this board definition permanently available across all PlatformIO projects, copy the [`waveshare_esp32s3_nano.json`](https://github.com/AureliusBinus/Green.Guardian/blob/main/boards/waveshare_esp32s3_nano.json) file to:
 
 ```path
 C:\Users\<username>\.platformio\platforms\espressif32\boards\waveshare_esp32s3_nano.json
@@ -38,6 +38,7 @@ Replace `<username>` with your actual Windows username. This will make the board
 
 - **Product Wiki**: [https://www.waveshare.com/wiki/ESP32-S3-Nano](https://www.waveshare.com/wiki/ESP32-S3-Nano)
 - **Product Store**: [https://www.waveshare.com/esp32-s3-nano.htm](https://www.waveshare.com/esp32-s3-nano.htm)
+- **board.json**: [https://github.com/AureliusBinus/Green.Guardian/blob/main/boards/waveshare_esp32s3_nano.json](https://github.com/AureliusBinus/Green.Guardian/blob/main/boards/waveshare_esp32s3_nano.json)
 
 ## Board Configuration
 
