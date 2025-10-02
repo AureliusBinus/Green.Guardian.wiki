@@ -1,1 +1,1 @@
-wok
+* Custom making a wokwi [board.json](https://github.com/wokwi/wokwi-boards)
